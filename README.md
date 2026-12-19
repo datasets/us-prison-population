@@ -3,7 +3,7 @@ For half a century the United States held about 100,000 to 220,000 people in sta
 ## What stands out
 
 - **The rate was steady for 50 years.** From 1925 to 1972 it stayed between 79 and 137 prisoners per 100,000 residents.
-- **It then more than quintupled**, to 506 per 100,000 in 2007 and 2008, the highest on record.
+- **It then more than quintupled**, to 506 per 100,000 in 2007 and 2008, the highest in the series.
 - **The fall since 2009 is real but partial.** The count fell 14% in 2020 alone, as courts and admissions slowed in the pandemic, and in 2023 the rate was 360 per 100,000: below the peak, but about four times the level of the early 1970s.
 
 ## Data
