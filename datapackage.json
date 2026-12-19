@@ -1,0 +1,174 @@
+{
+  "name": "us-prison-population",
+  "title": "US Prison Population since 1925",
+  "description": "For half a century the United States held about 100,000 to 220,000 people in state and federal prisons; then the number rose eightfold, from 196,000 in 1972 to a peak of 1.55 million in 2009. By 2023 it was 1.21 million, 22% below the peak. Sentenced prisoners at the end of every year from 1925 to 2023, with the imprisonment rate per 100,000 residents where the Bureau of Justice Statistics published it, stitched from its National Prisoner Statistics reports.",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "path": "https://www.usa.gov/government-works",
+      "title": "Public domain: a work of the US federal government"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BJS, Prisoners 1925-81 (NCJ 85861), table 1",
+      "path": "https://bjs.ojp.gov/content/pub/pdf/p2581.pdf"
+    },
+    {
+      "title": "BJS, Historical Statistics on Prisoners in State and Federal Institutions, Yearend 1925-86 (NCJ 111098), used as a cross-check",
+      "path": "https://bjs.ojp.gov/content/pub/pdf/hspsfiy25-86.pdf"
+    },
+    {
+      "title": "BJS, Prisoners in 2012: Trends in Admissions and Releases, 1991-2012 (NCJ 243920), figure 1",
+      "path": "https://bjs.ojp.gov/redirect-legacy/content/pub/sheets/p12tar9112.zip"
+    },
+    {
+      "title": "BJS, Prisoners in 2013 (NCJ 247282), table 5",
+      "path": "https://bjs.ojp.gov/sites/bjs/files/media/document/p13.zip"
+    },
+    {
+      "title": "BJS, Prisoners in 2023: Statistical Tables (NCJ 310197), figure 1 and table 5",
+      "path": "https://bjs.ojp.gov/document/p23st.zip"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "name": "prisoners",
+      "path": "data/prisoners.csv",
+      "title": "Sentenced prisoners in US state and federal prisons at yearend, 1925-2023",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "basis"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year; counts are for 31 December."
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "custody (prisoners held in a state's or the federal system's own facilities, the basis to 1977) or jurisdiction (prisoners under a system's legal authority wherever held, the basis from 1977); 1977 has both."
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Who is counted, which changed in 1940 and 1971."
+          },
+          {
+            "name": "sentenced_prisoners",
+            "type": "integer",
+            "description": "Number of sentenced prisoners in state and federal prisons."
+          },
+          {
+            "name": "imprisonment_rate",
+            "type": "integer",
+            "description": "Sentenced prisoners per 100,000 US residents, as published by BJS; blank for 1982-2002, which no source table used here covers."
+          },
+          {
+            "name": "male",
+            "type": "integer",
+            "description": "Male sentenced prisoners, 1925-1977 only."
+          },
+          {
+            "name": "female",
+            "type": "integer",
+            "description": "Female sentenced prisoners, 1925-1977 only."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "BJS report each figure is taken from."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "prisoners",
+      "title": "America held about 200,000 prisoners for half a century, then eight times as many by 2009",
+      "description": "Sentenced prisoners in US state and federal prisons at the end of each year, 1925-2023 (Bureau of Justice Statistics; custody counts to 1976, jurisdiction counts from 1977).",
+      "resources": [
+        "prisoners"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? year(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.basis == 'jurisdiction' || datum.yr < 1977"
+          },
+          {
+            "calculate": "toNumber(datum.sentenced_prisoners) / 1000000",
+            "as": "m"
+          }
+        ],
+        "mark": {
+          "type": "area",
+          "line": {
+            "color": "#7c2d12"
+          },
+          "color": "#fdba74",
+          "opacity": 0.8
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                1925,
+                2023
+              ]
+            },
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 10
+            }
+          },
+          "y": {
+            "field": "m",
+            "type": "quantitative",
+            "axis": {
+              "title": "Sentenced prisoners (millions)",
+              "format": ".1f"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "yr",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "sentenced_prisoners",
+              "type": "quantitative",
+              "format": ",",
+              "title": "Prisoners"
+            },
+            {
+              "field": "imprisonment_rate",
+              "title": "Per 100,000"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

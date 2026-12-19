@@ -1,0 +1,25 @@
+Bureau of Justice Statistics,,,,
+Filename: p23stf01.csv,,,,
+"Figure 1. Total and sentenced prisoners under the jurisdiction of state or federal correctional authorities, 2013–2023",,,,
+Report title: Prisoners in 2023 – Statistical Tables   NCJ 310197,,,,
+"Data source: Bureau of Justice Statistics, National Prisoner Statistics, 2013–2023",,,,
+"Authors: Derek Mueller, PhD, and Rich Kluckow, DSW, BJS Statisticians",,,,
+Refer questions to: askbjs@usdoj.gov,,,,
+Date of version: 9/30/25,,,,
+,,,,
+"Figure 1. Total and sentenced prisoners under the jurisdiction of state or federal correctional authorities, 2013–2023",,,,
+,Prisoners,,,
+Year,Total jurisdiction,Sentenced jurisdiction,State jurisdiction,FBOP jurisdiction
+2013,"1,576,950","1,520,403","1,361,084","215,866"
+2014,"1,562,319","1,507,781","1,351,752","210,567"
+2015,"1,526,603","1,476,847","1,330,148","196,455"
+2016,"1,508,129","1,459,948","1,318,937","189,192"
+2017,"1,489,189","1,439,877","1,306,131","183,058"
+2018,"1,464,385","1,413,370","1,284,487","179,898"
+2019,"1,430,165","1,379,786","1,255,049","175,116"
+2020,"1,221,164","1,185,733","1,069,008","152,156"
+2021,"1,205,087","1,165,736","1,047,773","157,314"
+2022,"1,230,143","1,185,648","1,070,834","159,309"
+2023,"1,254,224","1,210,308","1,097,597","156,627"
+"Note: Jurisdiction refers to the legal authority of state or federal correctional officials over a prisoner, regardless of where the prisoner is held. Counts are for December 31 of each year and are based on prisoners with any sentence status (total jurisdiction) and those sentenced to more than 1 year (sentenced jurisdiction). Federal Bureau of Prisons (FBOP) and state counts are of total with any sentence status. See tables 1 and 3 for counts.",,,,
+"Source: Bureau of Justice Statistics, National Prisoner Statistics, 2013–2023.",,,,
