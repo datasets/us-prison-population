@@ -106,7 +106,7 @@
         "height": 320,
         "transform": [
           {
-            "calculate": "isDate(datum.year) ? year(datum.year) : toNumber(datum.year)",
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
             "as": "yr"
           },
           {
