@@ -95,7 +95,7 @@
   "views": [
     {
       "name": "prisoners",
-      "title": "America held about 200,000 prisoners for half a century, then eight times as many by 2009",
+      "title": "US prisons held no more than 220,000 people until 1974; by 2009, 1.55 million",
       "description": "Sentenced prisoners in US state and federal prisons at the end of each year, 1925-2023 (Bureau of Justice Statistics; custody counts to 1976, jurisdiction counts from 1977).",
       "resources": [
         "prisoners"
