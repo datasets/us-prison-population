@@ -1,7 +1,7 @@
 {
   "name": "us-prison-population",
   "title": "US Prison Population since 1925",
-  "description": "For half a century the United States held about 100,000 to 220,000 people in state and federal prisons; then the number rose eightfold, from 196,000 in 1972 to a peak of 1.55 million in 2009. By 2023 it was 1.21 million, 22% below the peak. Sentenced prisoners at the end of every year from 1925 to 2023, with the imprisonment rate per 100,000 residents where the Bureau of Justice Statistics published it, stitched from its National Prisoner Statistics reports.",
+  "description": "For half a century the United States held about 100,000 to 220,000 people in state and federal prisons; then the number rose eightfold, from 196,000 in 1972 to a peak of 1.55 million in 2009. It fell to 1.17 million in 2021, then rose to 1.21 million in 2023, 22% below the peak. Sentenced prisoners at the end of every year from 1925 to 2023, with the imprisonment rate per 100,000 residents where the Bureau of Justice Statistics published it, stitched from its National Prisoner Statistics reports.",
   "licenses": [
     {
       "name": "US-PD",

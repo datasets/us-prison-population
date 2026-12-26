@@ -1,10 +1,10 @@
-For half a century the United States held about 100,000 to 220,000 people in state and federal prisons. Then the number rose eightfold, from 196,000 in 1972 to a peak of 1.55 million in 2009. By 2023 it was 1.21 million, 22% below that peak. This dataset gives the number of sentenced prisoners at the end of every year from 1925 to 2023, with the imprisonment rate per 100,000 residents where the Bureau of Justice Statistics (BJS) published it.
+For half a century the United States held about 100,000 to 220,000 people in state and federal prisons. Then the number rose eightfold, from 196,000 in 1972 to a peak of 1.55 million in 2009. It fell to 1.17 million in 2021, then rose two years running to 1.21 million in 2023, 22% below that peak. This dataset gives the number of sentenced prisoners at the end of every year from 1925 to 2023, with the imprisonment rate per 100,000 residents where the Bureau of Justice Statistics (BJS) published it.
 
 ## What stands out
 
 - **The rate was steady for 50 years.** From 1925 to 1972 it stayed between 79 and 137 prisoners per 100,000 residents.
 - **It then more than quintupled**, to 506 per 100,000 in 2007 and 2008, the highest in the series.
-- **The fall since 2009 is real but partial.** The count fell 14% in 2020 alone, as courts and admissions slowed in the pandemic, and in 2023 the rate was 360 per 100,000: below the peak, but about four times the level of the early 1970s.
+- **The fall after 2009 was partial, and it stopped in 2021.** The count fell 14% in 2020 alone, as courts and admissions slowed in the pandemic. The rate reached a low of 350 per 100,000 in 2021 and was back up to 360 in 2023: below the peak, but about four times the level of the early 1970s.
 
 ## Data
 
